@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autolala",
+  "version": "${version}",
+  "name": "AutoLala",
+  "description": "Joins play.lalamc.fun, logs in, goes to lifesteal and keeps you in /warp afk.",
+  "environment": "client",
+  "entrypoints": { "client": ["dox.autolala.AutoLalaMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
